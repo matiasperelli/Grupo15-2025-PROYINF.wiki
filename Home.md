@@ -32,7 +32,7 @@ Desarrollar un sistema de gestión de préstamos que permita a los clientes soli
 - **Área de Cobranza**: Encargada de enviar notificaciones y gestionar pagos atrasados.
 
 ## Diagrama de contexto
-![Diagrama de contexto](../img/DiagramaContexto.png)
+![Diagrama de contexto](https://github.com/matiasperelli/GrupoSoftsy-2025-PROYINF/blob/main/img/DiagramaDeContexto.jpeg?raw=true)
 
 # Modelo de dominio
 ![Modelo de Dominio](https://github.com/matiasperelli/GrupoSoftsy-2025-PROYINF/blob/main/img/ModeloDeDominio.jpeg?raw=true)
