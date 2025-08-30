@@ -34,5 +34,5 @@ Desarrollar un sistema de gestión de préstamos que permita a los clientes soli
 ## Diagrama de contexto
 ![Diagrama de contexto](../img/DiagramaContexto.png)
 
-# Modelo de dominio
-![Modelo de Dominio](../img/DiagramaDeDominio.jpeg)
+# Diagrama de dominio
+![Diagrama de Dominio](Diagrama-de-dominio)
