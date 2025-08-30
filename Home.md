@@ -35,6 +35,6 @@ Desarrollar un sistema de gestión de préstamos que permita a los clientes soli
 ![Diagrama de contexto](../img/DiagramaContexto.png)
 
 # Modelo de dominio
-![Modelo de Dominio](https://github.com/matiasperelli/GrupoSoftsy-2025-PROYINF/blob/main/img/DiagramaDeDominio.jpeg?raw=true)
+![Modelo de Dominio](https://github.com/matiasperelli/GrupoSoftsy-2025-PROYINF/blob/main/img/ModeloDeDominio.jpeg?raw=true)
 
 
