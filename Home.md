@@ -8,5 +8,5 @@ Aquí están las secciones del proyecto:
 - [Diagrama de contexto](Diagrama-de-contexto)  
 - [Modelo de dominio](Modelo-de-dominio)
 - [Diagrama de secuencia (HU3)](Diagrama-de-secuencia-(HU3))
-- [Diagrama de secuencia (HU2)] 
+- [Diagrama de secuencia (HU2)](Diagrama-de-secuencia-(HU2)) 
 
