@@ -9,4 +9,4 @@ Aquí están las secciones del proyecto:
 - [Modelo de dominio](Modelo-de-dominio)
 - [Diagrama de secuencia (HU3)](Diagrama-de-secuencia-(HU3))
 - [Diagrama de secuencia (HU2)](Diagrama-de-secuencia-(HU2)) 
-
+- [Diagrama de secuencia (HU1)](Diagrama-de-secuencia-(HU1)) 
