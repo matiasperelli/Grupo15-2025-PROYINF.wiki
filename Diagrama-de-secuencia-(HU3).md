@@ -8,4 +8,5 @@ Tercero, la decisión final se guarda en el sistema PostgreSQL (aprobada o recha
 
 Cuarto, el cliente puede consultar el estado posteriormente mediante el endpoint /estado/{id}.
 
-<img width="627" height="472" alt="image" src="https://github.com/user-attachments/assets/4b7f1e80-ee17-4439-b005-d36d40946d37" />
+
+<img width="1062" height="742" alt="image" src="https://github.com/user-attachments/assets/cf26ff4f-ed76-4abb-8c62-933d2ed2f6a3" />
