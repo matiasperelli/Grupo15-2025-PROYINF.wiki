@@ -252,8 +252,6 @@ curl -X GET http://localhost:3000/api/simulaciones/42
   2. Se realiza `POST /api/evaluar`.
   3. Se muestran `cuota`, `score`, `estado` y (opcional) el `id` para consulta HU3.
 * **CORS**: habilitado en el backend para pruebas locales del front.
-* **Persistencia mínima**: suficiente para HU1–HU4.
-* **Sin autenticación** por tratarse de un prototipo académico.
 
 ---
 
