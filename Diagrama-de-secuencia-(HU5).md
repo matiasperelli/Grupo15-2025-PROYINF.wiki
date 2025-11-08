@@ -1,4 +1,4 @@
-<img width="1000" height="1000" alt="Mermaid Chart - Create complex, visual diagrams with text -2025-11-08-001632" src="https://github.com/user-attachments/assets/b71cbe87-ad2c-4fe0-8b0f-86ed9c0766dd" />
+<img width="1000" height="600" alt="Mermaid Chart - Create complex, visual diagrams with text -2025-11-08-001632" src="https://github.com/user-attachments/assets/b71cbe87-ad2c-4fe0-8b0f-86ed9c0766dd" />
 
 Descripción:
 Como cliente, quiero firmar digitalmente el contrato y el pagaré del préstamo aprobado, para finalizar el proceso sin ir presencialmente.
