@@ -83,15 +83,13 @@ Recibe `monto`, `plazo` (meses) e `ingreso`; calcula **cuota**, **score** y **es
 
 **Reglas de negocio (prototipo)**
 
-* Tasa mensual fija: **1.5%**.
-* Cuota:
-  [
-  \text{cuota} = \frac{\text{monto}\cdot \text{tasa}}{1 - (1+\text{tasa})^{-\text{plazo}}}
-  ]
-* Porcentaje de carga: `cuota / ingreso`.
-* **Score:** `round(100 - porcentaje*100)` con piso en 0.
+* **Tasa mensual fija:** **1.5%**
+* **Cuota:** `cuota = (monto * tasa) / (1 - (1 + tasa)^(-plazo))`
+* **Porcentaje de carga:** `porcentaje = cuota / ingreso`
+* **Score:** `score = max(0, round(100 - porcentaje * 100))`
 * **Estado:** “Preaprobado” si `score >= 60`, de lo contrario “Rechazado”.
-* Persistencia: `INSERT INTO simulaciones (monto, plazo, ingreso, score, estado, cuota)`.
+* **Persistencia:** `INSERT INTO simulaciones (monto, plazo, ingreso, score, estado, cuota)`
+
 
 **Ejemplo – solicitud**
 
