@@ -1,6 +1,6 @@
 # Servicios (API del Prototipo – Grupo 15)
 
-**Ámbito:** hasta HU4 (sin incluir H5 ni H6)
+**Ámbito:** hasta HU4 
 **Base URL (Docker local):** `http://localhost:3000`
 **Formato:** JSON (`Content-Type: application/json`)
 **Auth:** No requerida (prototipo)
