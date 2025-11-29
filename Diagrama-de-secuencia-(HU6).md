@@ -11,4 +11,4 @@ El backend deja el préstamo en estado “Firmado”, registra el intento fallid
 
 En síntesis, el diagrama documenta cómo el sistema ejecuta, valida y monitorea el proceso de desembolso, asegurando consistencia y trazabilidad tanto en éxito como en fallo.
 
-<img width="3508" height="2628" alt="image" src="https://github.com/user-attachments/assets/2a261c27-7917-4ee4-a204-f9331dd1eb75" />
+<img width="2000" height="1000" alt="image" src="https://github.com/user-attachments/assets/2a261c27-7917-4ee4-a204-f9331dd1eb75" />
